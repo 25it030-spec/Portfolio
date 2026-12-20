@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Divyasree Jagannathan — IT student and aspiring frontend developer.">
+  <title>Divyasree Jagannathan | Portfolio</title>
+  <style>
+    :root { --bg:#0b1020; --panel:#141c31; --text:#eef2ff; --muted:#aab5d0; --accent:#8b9cff; --line:#26324e; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Inter,system-ui,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1080px,90%); margin:auto; }
+    header { position:sticky; top:0; z-index:10; background:rgba(11,16,32,.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+    nav { min-height:70px; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .logo { font-weight:800; letter-spacing:.4px; color:var(--accent); }
+    .navlinks { display:flex; gap:22px; color:var(--muted); font-size:.94rem; }
+    .navlinks a:hover, .textlink:hover { color:var(--accent); }
+    .hero { padding:100px 0 85px; display:grid; grid-template-columns:1.5fr .8fr; gap:45px; align-items:center; }
+    .eyebrow { color:var(--accent); font-weight:700; margin-bottom:14px; }
+    h1 { font-size:clamp(2.5rem,6vw,4.7rem); line-height:1.08; letter-spacing:-2px; margin-bottom:20px; }
+    .hero p { color:var(--muted); max-width:620px; font-size:1.08rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:28px; }
+    .btn { padding:12px 19px; border-radius:10px; font-weight:700; display:inline-block; border:1px solid var(--accent); }
+    .primary { background:var(--accent); color:#10152b; }
+    .secondary { color:var(--text); }
+    .profile-card { background:linear-gradient(145deg,#1a2542,#11182b); border:1px solid var(--line); border-radius:22px; padding:30px; text-align:center; }
+    .avatar { width:112px; height:112px; margin:0 auto 18px; border-radius:50%; display:grid; place-items:center; background:#27345a; color:var(--accent); font-size:2.2rem; font-weight:800; border:2px solid #5669b8; }
+    .profile-card p { font-size:.95rem; margin-top:8px; }
+    section { padding:65px 0; border-top:1px solid var(--line); }
+    .section-title { font-size:2rem; margin-bottom:12px; }
+    .section-intro { color:var(--muted); margin-bottom:28px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:23px; }
+    .card h3 { margin-bottom:9px; }
+    .card p, .card li { color:var(--muted); font-size:.95rem; }
+    .taglist { display:flex; flex-wrap:wrap; gap:9px; margin-top:17px; }
+    .tag { background:#202b49; color:#dce3ff; border:1px solid #33436d; border-radius:999px; padding:6px 11px; font-size:.85rem; }
+    .skills { display:flex; flex-wrap:wrap; gap:12px; }
+    .skill { padding:12px 16px; background:var(--panel); border:1px solid var(--line); border-radius:10px; }
+    .contact-box { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:28px; }
+    .contact-box p { color:var(--muted); margin:8px 0 20px; }
+    footer { padding:28px 0; color:var(--muted); text-align:center; font-size:.9rem; }
+    @media(max-width:760px) {
+      .hero { grid-template-columns:1fr; padding:70px 0 55px; }
+      .profile-card { max-width:390px; }
+      .grid { grid-template-columns:1fr; }
+      .navlinks { gap:12px; font-size:.82rem; }
+      .logo { font-size:.9rem; }
+    }
+    @media(max-width:430px) { .navlinks a:nth-child(2) { display:none; } }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#home">DIVYASREE.DEV</a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">IT STUDENT · ASPIRING FRONTEND DEVELOPER</div>
+      <h1>Hi, I'm<br><span style="color:var(--accent)">Divyasree.</span></h1>
+      <p>I build clean, responsive and user-friendly web experiences. I'm currently learning, creating projects and looking for opportunities to work with people who need a thoughtful website.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View my work</a>
+        <a class="btn secondary" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar">DJ</div>
+      <h2>Divyasree Jagannathan</h2>
+      <p>B.Tech Information Technology<br>RMK Engineering College</p>
+      <div class="taglist" style="justify-content:center">
+        <span class="tag">Frontend</span><span class="tag">Problem Solving</span><span class="tag">AI Projects</span>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2 class="section-title">About me</h2>
+      <p class="section-intro">A little introduction.</p>
+      <div class="card">
+        <p>I'm an Information Technology student interested in software development, frontend engineering and practical AI applications. I enjoy turning ideas into useful digital experiences, learning new tools and improving through hands-on projects. I'm open to beginner-friendly freelance website projects and collaboration opportunities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2 class="section-title">Skills & tools</h2>
+      <p class="section-intro">Technologies I'm learning and working with.</p>
+      <div class="skills">
+        <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript — learning</span>
+        <span class="skill">C</span><span class="skill">C++</span><span class="skill">Java</span>
+        <span class="skill">Python</span><span class="skill">SQL</span><span class="skill">Git & GitHub</span>
+        <span class="skill">VS Code</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2 class="section-title">Selected projects</h2>
+      <p class="section-intro">A few projects that represent my interests. Add your GitHub links before sharing this portfolio with clients.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>MediTrace AI</h3>
+          <p>An AI-focused concept for reconciling patient history across documents with evidence links, timelines and uncertainty-aware insights.</p>
+          <div class="taglist"><span class="tag">AI</span><span class="tag">Healthcare</span><span class="tag">Research</span></div>
+        </article>
+        <article class="card">
+          <h3>Hostel Complaint Management</h3>
+          <p>A student-focused project concept to submit, track and manage hostel complaints in a more organised way.</p>
+          <div class="taglist"><span class="tag">Web App</span><span class="tag">Problem Solving</span></div>
+        </article>
+        <article class="card">
+          <h3>AI Voice Health Monitoring</h3>
+          <p>A project concept exploring personal voice baselines and changes over time to provide explainable wellness insights.</p>
+          <div class="taglist"><span class="tag">AI</span><span class="tag">Voice Analysis</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2 class="section-title">Let's work together</h2>
+      <div class="contact-box">
+        <h3>Have a website idea or a project?</h3>
+        <p>I'm interested in simple business websites, portfolio sites and landing pages. Reach out and tell me what you need.</p>
+        <!-- Replace the placeholders below with your real contact details. -->
+        <div class="actions">
+          <a class="btn primary" href="mailto:your.email@example.com">Email me</a>
+          <a class="btn secondary" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Divyasree Jagannathan · Built with HTML & CSS</div></footer>
+</body>
+</html>
