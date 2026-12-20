@@ -3,149 +3,157 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Divyasree Jagannathan — IT student and aspiring frontend developer.">
-  <title>Divyasree Jagannathan | Portfolio</title>
+  <meta name="description" content="Divyasree Jagannathan — aspiring frontend developer creating clean, responsive websites.">
+  <title>Divyasree Jagannathan | Frontend Developer</title>
   <style>
-    :root { --bg:#0b1020; --panel:#141c31; --text:#eef2ff; --muted:#aab5d0; --accent:#8b9cff; --line:#26324e; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    html { scroll-behavior:smooth; }
-    body { font-family:Inter,system-ui,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-    a { color:inherit; text-decoration:none; }
-    .wrap { width:min(1080px,90%); margin:auto; }
-    header { position:sticky; top:0; z-index:10; background:rgba(11,16,32,.92); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
-    nav { min-height:70px; display:flex; justify-content:space-between; align-items:center; gap:20px; }
-    .logo { font-weight:800; letter-spacing:.4px; color:var(--accent); }
-    .navlinks { display:flex; gap:22px; color:var(--muted); font-size:.94rem; }
-    .navlinks a:hover, .textlink:hover { color:var(--accent); }
-    .hero { padding:100px 0 85px; display:grid; grid-template-columns:1.5fr .8fr; gap:45px; align-items:center; }
-    .eyebrow { color:var(--accent); font-weight:700; margin-bottom:14px; }
-    h1 { font-size:clamp(2.5rem,6vw,4.7rem); line-height:1.08; letter-spacing:-2px; margin-bottom:20px; }
-    .hero p { color:var(--muted); max-width:620px; font-size:1.08rem; }
-    .actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:28px; }
-    .btn { padding:12px 19px; border-radius:10px; font-weight:700; display:inline-block; border:1px solid var(--accent); }
-    .primary { background:var(--accent); color:#10152b; }
-    .secondary { color:var(--text); }
-    .profile-card { background:linear-gradient(145deg,#1a2542,#11182b); border:1px solid var(--line); border-radius:22px; padding:30px; text-align:center; }
-    .avatar { width:112px; height:112px; margin:0 auto 18px; border-radius:50%; display:grid; place-items:center; background:#27345a; color:var(--accent); font-size:2.2rem; font-weight:800; border:2px solid #5669b8; }
-    .profile-card p { font-size:.95rem; margin-top:8px; }
-    section { padding:65px 0; border-top:1px solid var(--line); }
-    .section-title { font-size:2rem; margin-bottom:12px; }
-    .section-intro { color:var(--muted); margin-bottom:28px; }
-    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-    .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:23px; }
-    .card h3 { margin-bottom:9px; }
-    .card p, .card li { color:var(--muted); font-size:.95rem; }
-    .taglist { display:flex; flex-wrap:wrap; gap:9px; margin-top:17px; }
-    .tag { background:#202b49; color:#dce3ff; border:1px solid #33436d; border-radius:999px; padding:6px 11px; font-size:.85rem; }
-    .skills { display:flex; flex-wrap:wrap; gap:12px; }
-    .skill { padding:12px 16px; background:var(--panel); border:1px solid var(--line); border-radius:10px; }
-    .contact-box { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:28px; }
-    .contact-box p { color:var(--muted); margin:8px 0 20px; }
-    footer { padding:28px 0; color:var(--muted); text-align:center; font-size:.9rem; }
-    @media(max-width:760px) {
-      .hero { grid-template-columns:1fr; padding:70px 0 55px; }
-      .profile-card { max-width:390px; }
-      .grid { grid-template-columns:1fr; }
-      .navlinks { gap:12px; font-size:.82rem; }
-      .logo { font-size:.9rem; }
+    :root {
+      --bg:#080b14; --surface:#111725; --surface2:#151e30; --text:#f4f6ff;
+      --muted:#a7b0c5; --accent:#a7f3d0; --accent2:#8bb8ff; --border:#273248;
     }
-    @media(max-width:430px) { .navlinks a:nth-child(2) { display:none; } }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,11,20,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-weight:850;letter-spacing:.08em;color:var(--accent);font-size:.92rem}
+    .navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:.92rem}
+    .navlinks a:hover{color:var(--accent)}
+    .nav-cta{border:1px solid var(--accent);padding:8px 14px;border-radius:999px;color:var(--accent)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.35fr .75fr;align-items:center;gap:70px;padding:90px 0}
+    .badge{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid #345044;background:#10251f;color:var(--accent);border-radius:999px;font-size:.83rem;margin-bottom:24px}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+    h1{font-size:clamp(3rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.065em;margin-bottom:24px}
+    .gradient{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy{max-width:650px;color:var(--muted);font-size:1.08rem}
+    .buttons{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:11px;font-weight:750;border:1px solid var(--border);transition:.2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--accent);color:#07120e;border-color:var(--accent)}
+    .btn-ghost{color:var(--text);background:transparent}
+    .hero-card{position:relative;background:linear-gradient(145deg,#18243a,#101725);border:1px solid var(--border);border-radius:25px;padding:32px;box-shadow:0 24px 80px #0006}
+    .hero-card:before{content:"";position:absolute;inset:-1px;border-radius:25px;background:linear-gradient(145deg,#a7f3d044,transparent 45%,#8bb8ff33);z-index:-1;filter:blur(18px)}
+    .monogram{height:105px;width:105px;display:grid;place-items:center;border-radius:28px;background:linear-gradient(135deg,#a7f3d0,#8bb8ff);color:#0a1420;font-size:2.5rem;font-weight:900;margin-bottom:23px}
+    .hero-card h2{font-size:1.45rem}
+    .hero-card p{color:var(--muted);margin-top:5px}
+    .mini-line{height:1px;background:var(--border);margin:23px 0}
+    .quick-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .quick-facts strong{display:block;color:var(--accent);font-size:1.1rem}
+    .quick-facts span{font-size:.82rem;color:var(--muted)}
+    section{padding:86px 0;border-top:1px solid #1b2435}
+    .kicker{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:9px}
+    .section-title{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin-bottom:12px}
+    .section-lead{color:var(--muted);max-width:690px;margin-bottom:32px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+    .panel{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:27px}
+    .panel p{color:var(--muted)}
+    .skill-grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+    .chip{padding:8px 13px;border-radius:9px;background:#182338;border:1px solid #2c3c58;color:#dce7ff;font-size:.9rem}
+    .service-grid,.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .service-card,.project-card{background:var(--surface);border:1px solid var(--border);border-radius:17px;padding:24px;transition:.2s}
+    .service-card:hover,.project-card:hover{transform:translateY(-4px);border-color:#557b75}
+    .icon{height:42px;width:42px;display:grid;place-items:center;border-radius:12px;background:#18342c;color:var(--accent);font-size:1.2rem;margin-bottom:18px}
+    .service-card h3,.project-card h3{margin-bottom:9px}
+    .service-card p,.project-card p{color:var(--muted);font-size:.94rem}
+    .project-top{height:120px;border-radius:12px;margin-bottom:18px;background:linear-gradient(135deg,#1b3b39,#26385a);display:flex;align-items:center;justify-content:center;color:#b9f6de;font-size:2rem;font-weight:850;letter-spacing:.06em}
+    .project-card:nth-child(2) .project-top{background:linear-gradient(135deg,#30284d,#203e59);color:#c6c2ff}
+    .project-card:nth-child(3) .project-top{background:linear-gradient(135deg,#44302b,#253b50);color:#ffd3ad}
+    .project-note{font-size:.82rem!important;margin-top:12px;color:#d3d9e8!important}
+    .contact-wrap{background:linear-gradient(135deg,#142b28,#17213a);border:1px solid #34534e;border-radius:22px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .contact-wrap p{color:var(--muted);max-width:590px;margin-top:8px}
+    footer{padding:28px 0;color:var(--muted);font-size:.88rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:38px;min-height:auto;padding:75px 0}.hero-card{max-width:440px}.about-grid{grid-template-columns:1fr}.service-grid,.project-grid{grid-template-columns:1fr 1fr}.contact-wrap{display:block}.contact-wrap .buttons{margin-top:20px}}
+    @media(max-width:560px){.navlinks{gap:13px;font-size:.8rem}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.nav-cta{padding:7px 10px}.service-grid,.project-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero-card{padding:25px}section{padding:65px 0}.contact-wrap{padding:25px}}
   </style>
 </head>
 <body>
 <header>
-  <nav class="wrap">
-    <a class="logo" href="#home">DIVYASREE.DEV</a>
+  <nav class="container">
+    <a class="brand" href="#home">DIVYASREE<span style="color:#f4f6ff">.</span></a>
     <div class="navlinks">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a>
+      <a class="nav-cta" href="#contact">Let's talk</a>
     </div>
   </nav>
 </header>
 
 <main>
-  <div class="wrap hero" id="home">
+  <div class="container hero" id="home">
     <div>
-      <div class="eyebrow">IT STUDENT · ASPIRING FRONTEND DEVELOPER</div>
-      <h1>Hi, I'm<br><span style="color:var(--accent)">Divyasree.</span></h1>
-      <p>I build clean, responsive and user-friendly web experiences. I'm currently learning, creating projects and looking for opportunities to work with people who need a thoughtful website.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">View my work</a>
-        <a class="btn secondary" href="#contact">Contact me</a>
+      <div class="badge"><span class="dot"></span> Open to beginner freelance projects</div>
+      <h1>Building digital<br>experiences with<br><span class="gradient">purpose.</span></h1>
+      <p class="hero-copy">Hi, I'm Divyasree — an Information Technology student and aspiring frontend developer. I create clean, responsive and user-friendly web experiences while learning and growing with every project.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#projects">Explore my work ↗</a>
+        <a class="btn btn-ghost" href="#contact">Contact me</a>
       </div>
     </div>
-    <aside class="profile-card">
-      <div class="avatar">DJ</div>
+    <aside class="hero-card">
+      <div class="monogram">DJ</div>
       <h2>Divyasree Jagannathan</h2>
       <p>B.Tech Information Technology<br>RMK Engineering College</p>
-      <div class="taglist" style="justify-content:center">
-        <span class="tag">Frontend</span><span class="tag">Problem Solving</span><span class="tag">AI Projects</span>
+      <div class="mini-line"></div>
+      <div class="quick-facts">
+        <div><strong>Frontend</strong><span>Area of interest</span></div>
+        <div><strong>Curious</strong><span>Always learning</span></div>
       </div>
     </aside>
   </div>
 
   <section id="about">
-    <div class="wrap">
+    <div class="container">
+      <div class="kicker">Get to know me</div>
       <h2 class="section-title">About me</h2>
-      <p class="section-intro">A little introduction.</p>
-      <div class="card">
-        <p>I'm an Information Technology student interested in software development, frontend engineering and practical AI applications. I enjoy turning ideas into useful digital experiences, learning new tools and improving through hands-on projects. I'm open to beginner-friendly freelance website projects and collaboration opportunities.</p>
+      <p class="section-lead">A student developer who enjoys turning ideas into useful digital experiences.</p>
+      <div class="about-grid">
+        <div class="panel"><p>I'm studying Information Technology and building my skills in frontend development and software engineering. I enjoy creating practical projects, exploring AI-based ideas and learning tools that help me solve real problems. I'm currently open to small website projects such as personal portfolios, landing pages and simple business websites.</p></div>
+        <div class="panel"><h3>Tools & technologies</h3><div class="skill-grid"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript (learning)</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Git & GitHub</span><span class="chip">VS Code</span></div></div>
       </div>
     </div>
   </section>
 
-  <section id="skills">
-    <div class="wrap">
-      <h2 class="section-title">Skills & tools</h2>
-      <p class="section-intro">Technologies I'm learning and working with.</p>
-      <div class="skills">
-        <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript — learning</span>
-        <span class="skill">C</span><span class="skill">C++</span><span class="skill">Java</span>
-        <span class="skill">Python</span><span class="skill">SQL</span><span class="skill">Git & GitHub</span>
-        <span class="skill">VS Code</span>
+  <section id="services">
+    <div class="container">
+      <div class="kicker">How I can help</div>
+      <h2 class="section-title">Services</h2>
+      <p class="section-lead">Simple, responsive web solutions for individuals, students and small businesses.</p>
+      <div class="service-grid">
+        <article class="service-card"><div class="icon">✦</div><h3>Personal portfolio</h3><p>A clean personal website to showcase your profile, skills, work and contact details.</p></article>
+        <article class="service-card"><div class="icon">⌘</div><h3>Business website</h3><p>A simple online presence for a local business, service provider or small brand.</p></article>
+        <article class="service-card"><div class="icon">▤</div><h3>Landing page</h3><p>A focused, mobile-friendly page to introduce an event, product or service.</p></article>
       </div>
     </div>
   </section>
 
   <section id="projects">
-    <div class="wrap">
-      <h2 class="section-title">Selected projects</h2>
-      <p class="section-intro">A few projects that represent my interests. Add your GitHub links before sharing this portfolio with clients.</p>
-      <div class="grid">
-        <article class="card">
-          <h3>MediTrace AI</h3>
-          <p>An AI-focused concept for reconciling patient history across documents with evidence links, timelines and uncertainty-aware insights.</p>
-          <div class="taglist"><span class="tag">AI</span><span class="tag">Healthcare</span><span class="tag">Research</span></div>
-        </article>
-        <article class="card">
-          <h3>Hostel Complaint Management</h3>
-          <p>A student-focused project concept to submit, track and manage hostel complaints in a more organised way.</p>
-          <div class="taglist"><span class="tag">Web App</span><span class="tag">Problem Solving</span></div>
-        </article>
-        <article class="card">
-          <h3>AI Voice Health Monitoring</h3>
-          <p>A project concept exploring personal voice baselines and changes over time to provide explainable wellness insights.</p>
-          <div class="taglist"><span class="tag">AI</span><span class="tag">Voice Analysis</span></div>
-        </article>
+    <div class="container">
+      <div class="kicker">Things I've explored</div>
+      <h2 class="section-title">Featured projects</h2>
+      <p class="section-lead">Selected academic and concept projects. These descriptions are project summaries, not claims of completed commercial deployments.</p>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-top">MediTrace AI</div><h3>MediTrace AI</h3><p>An AI-focused concept for reconciling patient history across documents using evidence links, timelines and uncertainty-aware insights.</p><div class="skill-grid"><span class="chip">AI</span><span class="chip">Healthcare</span><span class="chip">Research</span></div></article>
+        <article class="project-card"><div class="project-top">HOSTEL</div><h3>Hostel Complaint Management</h3><p>A student-focused project concept to submit, track and manage hostel complaints in a more organised way.</p><div class="skill-grid"><span class="chip">Web app</span><span class="chip">Workflow</span></div></article>
+        <article class="project-card"><div class="project-top">VOICE AI</div><h3>AI Voice Health Monitoring</h3><p>A concept exploring personal voice baselines and changes over time to provide explainable wellness insights.</p><div class="skill-grid"><span class="chip">AI</span><span class="chip">Voice analysis</span></div></article>
       </div>
     </div>
   </section>
 
   <section id="contact">
-    <div class="wrap">
-      <h2 class="section-title">Let's work together</h2>
-      <div class="contact-box">
-        <h3>Have a website idea or a project?</h3>
-        <p>I'm interested in simple business websites, portfolio sites and landing pages. Reach out and tell me what you need.</p>
-        <!-- Replace the placeholders below with your real contact details. -->
-        <div class="actions">
-          <a class="btn primary" href="mailto:your.email@example.com">Email me</a>
-          <a class="btn secondary" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noopener">LinkedIn</a>
+    <div class="container">
+      <div class="contact-wrap">
+        <div><div class="kicker">Have a project in mind?</div><h2 class="section-title">Let's build something useful.</h2><p>Tell me a little about your website idea. I'm happy to discuss small projects and collaboration opportunities.</p></div>
+        <div class="buttons">
+          <!-- Replace these placeholders with your real contact/profile links before sharing. -->
+          <a class="btn btn-primary" href="mailto:your.email@example.com">Email me ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </div>
   </section>
 </main>
-<footer><div class="wrap">© 2026 Divyasree Jagannathan · Built with HTML & CSS</div></footer>
+<footer><div class="container footer-inner"><span>© 2026 Divyasree Jagannathan</span><span>Designed & built with HTML and CSS.</span></div></footer>
 </body>
 </html>
